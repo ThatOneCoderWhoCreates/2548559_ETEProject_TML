@@ -1,0 +1,34 @@
+[
+  {
+    "task": "Person detection (VWW)",
+    "model": "float32",
+    "test_accuracy_%": 84.3,
+    "size_KB": 841.2,
+    "colab_cpu_latency_ms": 0.31,
+    "eval_samples": 3000
+  },
+  {
+    "task": "Person detection (VWW)",
+    "model": "int8",
+    "test_accuracy_%": 84.4,
+    "size_KB": 298.2,
+    "colab_cpu_latency_ms": 0.21,
+    "eval_samples": 3000
+  },
+  {
+    "task": "Keyword spotting (Speech Commands)",
+    "model": "float32",
+    "test_accuracy_%": 96.32,
+    "size_KB": 93.5,
+    "colab_cpu_latency_ms": 0.43,
+    "eval_samples": 1795
+  },
+  {
+    "task": "Keyword spotting (Speech Commands)",
+    "model": "int8",
+    "test_accuracy_%": 96.38,
+    "size_KB": 45.2,
+    "colab_cpu_latency_ms": 0.26,
+    "eval_samples": 1795
+  }
+]

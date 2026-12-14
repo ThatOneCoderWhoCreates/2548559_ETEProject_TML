@@ -1,0 +1,63 @@
+{
+  "device": "powernap",
+  "machine": "aarch64",
+  "python": "3.13.5",
+  "runs_per_test": 300,
+  "models": {
+    "person_detection": {
+      "file": "vww_int8.tflite",
+      "size_kb": 298.2,
+      "input_shape": [
+        1,
+        96,
+        96,
+        3
+      ],
+      "input_dtype": "int8",
+      "input_scale": 1.0,
+      "input_zero_point": -128,
+      "output_scale": 0.00390625,
+      "output_zero_point": -128,
+      "inference": {
+        "mean_ms": 2.27,
+        "median_ms": 2.17,
+        "p95_ms": 3.2,
+        "runs": 300
+      },
+      "preprocessing": {
+        "mean_ms": 1.49,
+        "median_ms": 1.48,
+        "p95_ms": 1.57,
+        "runs": 300
+      }
+    },
+    "keyword_spotting": {
+      "file": "kws_int8.tflite",
+      "size_kb": 45.2,
+      "input_shape": [
+        1,
+        49,
+        40,
+        1
+      ],
+      "input_dtype": "int8",
+      "input_scale": 0.0746815875172615,
+      "input_zero_point": 57,
+      "output_scale": 0.00390625,
+      "output_zero_point": -128,
+      "inference": {
+        "mean_ms": 2.19,
+        "median_ms": 2.17,
+        "p95_ms": 2.29,
+        "runs": 300
+      },
+      "preprocessing": {
+        "mean_ms": 10.37,
+        "median_ms": 10.37,
+        "p95_ms": 10.48,
+        "runs": 300
+      }
+    }
+  },
+  "peak_process_memory_mb": 106.4
+}

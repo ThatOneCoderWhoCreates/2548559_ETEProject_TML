@@ -1,0 +1,20 @@
+{
+  "vww_classes": [
+    "non_person",
+    "person"
+  ],
+  "kws_labels": [
+    "_silence_",
+    "_unknown_",
+    "off",
+    "on"
+  ],
+  "img_size": 96,
+  "sample_rate": 16000,
+  "frame_len": 480,
+  "frame_step": 320,
+  "fft_len": 512,
+  "n_mels": 40,
+  "mel_fmin": 20.0,
+  "mel_fmax": 7600.0
+}
